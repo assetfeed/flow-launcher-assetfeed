@@ -122,7 +122,7 @@ def describe(segment):
     label = VERDICTS[segment["verdict"]]
     if segment["score"] is None:
         return label
-    return "%s. AI score %d%%" % (label, int(segment["score"] * 100 + 0.5))
+    return "%s. AI score %d%%." % (label, int(segment["score"] * 100 + 0.5))
 
 
 def summary(result, paras):

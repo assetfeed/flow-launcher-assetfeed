@@ -65,7 +65,7 @@ class PluginTest(unittest.TestCase):
         res = run("query", [TEXT], {"api_key": "k"})[0]["result"]
         self.assertEqual(res[0]["Title"], "AI-written share: 60%. Likely AI-written")
         self.assertIn("probabilistic estimate, not proof", res[0]["SubTitle"])
-        self.assertEqual(res[1]["Title"], "Paragraph 1: Likely AI-written. AI score 91%")
+        self.assertEqual(res[1]["Title"], "Paragraph 1: Likely AI-written. AI score 91%.")
 
     def test_error_shows_message(self):
         core.check = lambda *a, **k: (None, core.HTTP_ERRORS[402])
