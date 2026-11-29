@@ -1,0 +1,12 @@
+{
+    "ID": "19129456989244CAA681F725C498B5B4",
+    "ActionKeyword": "ai",
+    "Name": "AssetFeed AI Detector",
+    "Description": "Check typed or copied English text for AI writing. Shows the AI-written share and the verdict.",
+    "Author": "AssetFeed",
+    "Version": "1.0.0",
+    "Language": "python",
+    "Website": "https://assetfeed.com/ai-content-detector",
+    "IcoPath": "Images\\app.png",
+    "ExecuteFileName": "main.py"
+}

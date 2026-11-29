@@ -1,0 +1,12 @@
+body:
+  - type: passwordBox
+    attributes:
+      name: api_key
+      label: API key
+      description: Your AssetFeed API key. Create one at assetfeed.com/api-keys. When empty, the ASSETFEED_API_KEY environment variable is used.
+  - type: input
+    attributes:
+      name: timeout
+      label: Timeout (seconds)
+      description: How long to wait for the response.
+      defaultValue: "60"
