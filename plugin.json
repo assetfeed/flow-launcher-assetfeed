@@ -4,7 +4,7 @@
     "Name": "AssetFeed AI Detector",
     "Description": "Check typed or copied English text for AI writing. Shows the AI-written share and the verdict.",
     "Author": "AssetFeed",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "Language": "python",
     "Website": "https://assetfeed.com/ai-content-detector",
     "IcoPath": "Images\\app.png",

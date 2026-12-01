@@ -36,6 +36,20 @@ def run(method, params, settings=None):
     return [json.loads(line) for line in out.getvalue().splitlines() if line.strip()]
 
 
+class UserAgentTest(unittest.TestCase):
+    def test_check_sends_explicit_user_agent(self):
+        seen = {}
+
+        def opener(request, timeout):
+            seen["ua"] = request.get_header("User-agent")
+            raise OSError("stop")
+
+        core.check("k", core.paragraphs("x"), 5, opener)
+        self.assertEqual(seen["ua"], core.USER_AGENT)
+        with open(os.path.join(ROOT, "plugin.json")) as f:
+            self.assertEqual(seen["ua"], "flow-launcher-assetfeed/" + json.load(f)["Version"])
+
+
 class PluginTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
